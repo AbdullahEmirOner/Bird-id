@@ -1,0 +1,2 @@
+app_name: "bird-id-backend"
+api_prefix: "/api/v1"
